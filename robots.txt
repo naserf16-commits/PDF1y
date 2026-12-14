@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://naserf16-commits.github.io/PDF1y/sitemap.xml
